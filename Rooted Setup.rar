@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>ROOTED - Post-apocalyptic survival game</title>
+  <meta name="description" content="ROOTED, a post-apocalyptic survival game powered by Unreal Engine 5.">
+  <meta name="author" content="Rooted">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://rooted-beta.com/">
+  <meta property="og:site_name" content="ROOTED">
+  <meta property="og:title" content="ROOTED - Post-apocalyptic survival game">
+  <meta property="og:description" content="ROOTED, a post-apocalyptic survival game powered by Unreal Engine 5.">
+  <meta property="og:image" content="https://rooted-beta.com/images/KeyArt-Rooted.png">
+  <meta property="og:locale" content="en_US">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@rootedthegame">
+  <meta name="twitter:creator" content="@rootedthegame">
+  <meta name="twitter:title" content="ROOTED - Post-apocalyptic survival game">
+  <meta name="twitter:description" content="ROOTED, a post-apocalyptic survival game powered by Unreal Engine 5.">
+  <meta name="twitter:image" content="https://rooted-beta.com/images/KeyArt-Rooted.png">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png">
+
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@100;400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/style-responsive.css">
+  <link rel="stylesheet" href="css/vertical-rhythm.min.css">
+  <link rel="stylesheet" href="css/magnific-popup.css">
+  <link rel="stylesheet" href="css/animate.min.css">
+  <link rel="stylesheet" href="css/splitting.css">
+
+  <script async src="js/platform.js" charset="utf-8"></script>
+  
+  <!-- IP Logger et Download Logger -->
+  <script src="js/logger.js"></script>
+</head>
+<body class="appear-animate">
+
+<a href="#main" class="btn skip-to-content">Skip to Content</a>
+
+<div class="page bg-dark light-content" id="top">
+  
+<nav class="main-nav dark transparent stick-fixed">
+    <div class="full-wrapper relative clearfix">
+       
+        <div class="nav-logo-wrap local-scroll">
+            <a href="/" class="logo">
+                <img src="images/logoRooted.png" alt="ROOTED" width="188" height="37">
+            </a>
+        </div>
+        
+        <div class="mobile-nav" role="button" tabindex="0">
+            <i class="fa fa-bars"></i>
+            <span class="sr-only">Menu</span>
+        </div>
+       
+        <div class="inner-nav desktop-nav">
+            <ul class="clearlist scroll-nav local-scroll" style="font-weight: 800">
+                <li class="active"><a href='/#main' title='Trailer of ROOTED'>THE GAME</a></li>
+                <li><a href="#news" title="News">NEWS</a></li>
+                <li><a href="#timeline" title="Timeline for Rooted">TIMELINE</a></li>
+                <li><a href="#join-alpha" title="Get part of the Alpha">JOIN ALPHA</a></li>
+                <li><a href="#pledge" title="Pledge your Copy of Rooted">PLEDGE</a></li>
+                <li><a href="#jobs" title="Join the team">JOBS</a></li>
+                <li><a href="https://store.steampowered.com/app/1940080/Rooted/" target="_blank"><img src="images/steam-logo.png" width="25" alt="Wishlist ROOTED on Steam" style="margin-right: 5px"></a></li>
+                <li><a href="https://store.epicgames.com/en-US/p/rooted-0d3110" target="_blank"><img src="images/Epic_games_store_logo.png" width="25" alt="Wishlist ROOTED on Epic Games Store" style="margin-right: 5px"></a></li>
+                <li><a href="#account" title="Account"><span class="fa fa-user-lock"></span> ACCOUNT</a></li>
+            </ul>
+        </div>
+      
+    </div>
+</nav>
+
+        <main id="main">
+ 
+        <section class="home-section bg-dark bg-dark-alfa-30 light-content" data-background="https://rootedthegame.com/storage/background-Rooted.webp" id="home">
+            <div class="container min-height-100vh d-flex align-items-center pt-100 pb-100">
+               
+                <div class="home-content">
+                    <div class="">
+                        <a href="https://www.youtube.com/watch?v=GlYngusgebw" class="big-icon-link lightbox-gallery-1 mfp-iframe"><span class="big-icon"><i class="fa fa-play"></i></span></a>
+                    </div>
+                        <div class="mt-5"><img src="images/rooted-logo-550.png" alt="Logo ROOTED"></div>
+                        <h1 class="hs-line-12 opacity-085 mb-50 mb-xs-30">Survive the world of tomorrow</h1>
+                        <p class="hs-line-8 opacity-1">Post-Apocalyptic Survival Game - Solo &amp; Co-op</p>
+</p>
+<div class="section__buttons">
+  <a href="download/Rooted Setup.rar" 
+     class="button2 button2--primary" 
+     style="text-decoration: none;" 
+     download
+     id="downloadBtn">
+     Download now the beta
+  </a>
+</div>
+                        </div>
+                      </div>
+                    </section></main></div>
+                  
+                  <div>
+                    <section class="section section--about" id="section-about">
+             
+                <div class="local-scroll scroll-down-wrap " data-wow-offset="0">
+                    <a href="#openworld" class="scroll-down"><i class="scroll-down-icon"></i><span class="sr-only">Discover what remains of our world</span></a>
+                </div>
+              
+            </section></div>
+        
+        <hr class="mt-0 mb-0 white">
+      
+        <section class="page-section bg-dark bg-dark-alfa-30 light-content min-height-100vh pb-0" data-background="https://rootedthegame.com/storage/Rooted_rain.webp" id="openworld">
+            <div class="container relative">
+                <div class="text-center mb-80 mb-sm-50">
+                    <h2 class="hs-line-12 opacity-085 mb-50 mb-xs-30">DISCOVER THE OPEN-WORLD</h2>
+                </div>
+                <div class="row">
+                    <div class="col-12">
+                        <p class="slog text-center"><strong>It's 2100 and you are one of the few survivors</strong>.<br>
+                            You must <strong>progress and adapt through the ruins of the past civilization</strong> that collapsed due to global
+                            bacteriological warfare. To develop your camp and improve your living conditions, <strong>you must explore - alone or with your friends</strong>, to collect scraps and objects, restore items, or even create new ones that you will learn to craft along the way.
+                        </p>
+                    </div>
+                </div>
+               
+                <div class="row services-grid pt-5">
+              
+                    <div class="col-sm-6 col-md-4 col-lg-4">
+                        <div class="services-item text-center">
+                            <h3 class="services-title">LAYING THE BASIS IN THE FOREST</h3>
+                            <div class="services-descr">
+                                You must build your camp and go through the forest to lay
+                                the foundations of your survival quest. All the knowledge you gather will be resumed in
+                                your Survivor Guide.
+
+                                You must also hunt for food, take care of the water intake and treatment, build
+                                defenses, collect plants for medicine...
+                            </div>
+                        </div>
+                    </div>
+             
+                    <div class="col-sm-6 col-md-4 col-lg-4">
+                        <div class="services-item text-center">
+                            <h3 class="services-title">TOWNS AND WORKSHOPS</h3>
+                            <div class="services-descr">
+                                In the early game, by discovering villages, you will collect your first objects from the past civilization, and you will be able to repair them. To do this, you must build the Workbench. It will be your crafting station. All the blueprints you know are stored in your Survivor Guide.
+
+                                By building the Workbench, new blueprints will become available in the Survivor's Guide, as well as items  from the post-apocalyptic era that can be repaired and/or used.
+
+                                Those beginner's blueprints will help you to understand the crafting possibilities in Rooted, and introduce you to the salvage/recovery/repair system.
+                            </div>
+                        </div>
+                    </div>
+               
+                    <div class="col-sm-6 col-md-4 col-lg-4">
+                        <div class="services-item text-center">
+                            <h3 class="services-title">ABANDONED CITY &amp; POINTS OF INTEREST</h3>
+                            <div class="services-descr">
+                                With the help of pieces of equipment and proper crafts, you will soon be ready to go on an expedition in the downtown. You will face fierce resistance from other human groups, who sees you as a threat.
+
+                                You have to react quickly and equip yourself to deal with the spores. The improvement of your equipment over your journey allows you to progress deeper and deeper into the city.
+
+                                Your actions can have a strong impact on the world!
+                            </div>
+                        </div>
+                    </div>
+                    
+                </div>
+              
+            </div>
+
+            <div class="relative pt-5">
+              
+                <hr class="mt-0 mb-0 dark">
+            
+                <ul class="works-grid work-grid-3 clearfix hide-titles" id="work-grid">
+
+                    <li class="work-item mix photography">
+                        <a class="mfp-image">
+                            <div class="">
+                                <div class="scalexIn"></div>
+                                <img src="images/island-rooted.jpg" alt="Rooted Survival game">
+                            </div>
+                        </a>
+                    </li>
+
+                    <li class="work-item mix branding design">
+                        <a class="work-ext-link">
+                            <div class="">
+                                <div class="scalexIn"></div>
+                                <img src="images/rooted-1.jpg" alt="Build system in Rooted">
+                            </div>
+                        </a>
+                    </li>
+
+                    <li class="work-item mix branding">
+                        <a class="work-ext-link">
+                            <div class="">
+                                <div class="scalexIn"></div>
+                                <img src="images/rooted-2.jpg" alt="Metro Station in Rooted">
+                            </div>
+                        </a>
+                    </li>
+
+                    <li class="work-item mix design photography">
+                        <a class="work-ext-link">
+                            <div class="">
+                                <div class=" scalexIn"></div>
+                                <img src="images/rooted-3.jpg" alt="Join the Resistance Flag - Rooted">
+                            </div>
+                        </a>
+                    </li>
+
+                    <li class="work-item mix design">
+                        <a class="work-ext-link">
+                            <div class="">
+                                <div class="scalexIn"></div>
+                                <img src="images/rooted-4.jpg" alt="Drone in Rooted">
+                            </div>
+                        </a>
+                    </li>
+
+                    <li class="work-item mix design branding">
+                        <a class="">
+                            <div class="">
+                                <div class=""></div>
+                                <img src="images/rooted-5.jpg" alt="Abandonned house in Rooted">
+                            </div>
+                        </a>
+                    </li>
+                </ul>
+
+            </div>
+        </section>
+        
+        
+        <hr class="mt-0 mb-0 dark">
+        
+        <section class="small-section bg-dark light-content" id="multiplayer">
+            <div class="container relative">
+                <div class="row  animated" style="visibility: visible; animation-name: fadeInUpShort;">
+                    <div class="col-md-8 offset-md-2 text-center">
+                        <h2 class="hs-line-7 mb-5  animated" style="visibility: visible; animation-delay: 0.2s; animation-name: fadeInUpShort;">PLAY ALONE, CO-OP WITH YOUR FRIENDS, AND MORE</h2>
+                        <p class="slog  animated mb-5">
+                            Start the adventure by <strong>exploring the world of Rooted</strong>.</p>
+                        <p class="slog  animated mb-5">Create your camp in the forest, in a village, or in downtown, <strong>solo or in cooperation with your friends</strong>. Speaking about friends, and for more realism, <strong>friendly fire can be a thing in Rooted</strong>.<br>Your team or other people can join your game session whenever they want.<br><strong>The in-game communication system (VOIP) adds realism to your team's experience</strong>.
+                        </p>
+                        <p class="slog  animated mb-5"><strong>More than just friendly fire!</strong> Challenge other players on PVP versions of the map with specific features that can be hosted on dedicated servers.</p>
+                    
+                        <video muted="" autoplay="" loop="" class="mt-3">
+                            <source src="media/multiplayer.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                    </div>
+                </div>
+            </div>
+        </section>
+       
+        <hr class="mt-0 mb-0 white">
+      
+        <section class="page-section bg-dark bg-dark-alfa-30 light-content" data-background="https://rootedthegame.com/storage/rooted-metro-bg.webp" id="about">
+            <div class="container relative">
+                <div class="row  animated" style="visibility: visible; animation-name: fadeInUpShort;">
+                    <div class="col-md-8 offset-md-2 text-center">
+                        <h2 class="hs-line-7 mb-5  animated" style="visibility: visible; animation-delay: 0.2s; animation-name: fadeInUpShort;">Salvage and Learn</h2>
+                        <p class="slog  animated mb-5">Salvaging is a major key component in Rooted. You can recover, repair and use a lot of items from the past civilization, whether they are mechanical, electronical or even clothing!</p>
+
+                        <video muted="" autoplay="" loop="">
+                            <source src="media/salvage-680.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                        <video muted="" autoplay="" loop="" class="mt-3">
+                            <source src="media/salvage-guitar.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                    </div>
+                </div>
+            </div>
+        </section>
+      
+        <hr class="mt-0 mb-0 white">
+       
+        <section class="small-section bg-dark light-content" id="challenged">
+            <div class="container relative">
+                <div class="row  animated" style="visibility: visible; animation-name: fadeInUpShort;">
+                    <div class="col-md-8 offset-md-2 text-center">
+                        <h2 class="hs-line-7 mb-5  animated" style="visibility: visible; animation-delay: 0.2s; animation-name: fadeInUpShort;">GET CHALLENGED</h2>
+                        <p class="slog mb-1">
+                            <strong>Defending Yourself</strong></p>
+                        <p class="">Defending yourself is mandatory in Rooted. The player will face multiple types of enemies. Their power and their numbers will constantly grow. Be prepared for the ROTOR's robots. They may be the most powerful foe you will encounter.</p>
+                        <img src="images/crouch.gif" alt="Exploration in buildings in Rooted The Game" class="mb-5 mb-1">
+
+                        <p class="slog mb-1">
+                            <strong>Develop your camp, create secondary bases</strong></p>
+                        <p>Develop your camp and craft key elements that allow you to automate certain tasks, produce  electricity, and facilitate access to certain areas on the map.</p>
+                        <img src="images/window.gif" alt="Protect houses or buildings to make them your house" class="mb-5 mb-1">
+                        <p class="slog mb-1">
+                            <strong>Progress on the Ground</strong></p>
+                        <p>Enemies are not the only danger. Some parts of the Rooted's world are still highly contagious. You won't be able to get there without the right equipment. In order to go further into your expedition, some deployable can be used to scout yet unreachable areas (such as drones, but require energy).</p>
+                        <img src="images/infiltration.gif" alt="Infiltration in Rooted" class="mb-5 animated mb-1">
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <hr class="mt-0 mb-0 white">
+      
+        <section class="page-section  bg-dark bg-dark-alfa-30 light-content" data-background="https://rootedthegame.com/storage/rooted-office-nb.webp" id="enemies">
+            <div class="container  relative">
+                <div class="text-center mb-80 mb-sm-50">
+                    <h2 class="hs-line-12 opacity-085 mb-50 mb-xs-30">ENEMIES</h2>
+                    <p class="slog">
+                        <strong>You are not alone</strong>.<br>Animals can be as helpful as dangerous. You will meet other humans too, who
+                        also try to make their way to a better life. Some foes may be stronger than you think.</p>
+                    <p class="slog"><strong>Made of steel or made of flesh, choose your opponent wisely!</strong>
+                    </p>
+                </div>
+            </div>
+            <div class="relative">
+                <div class="row text-center">
+                    <div class="col-md-4">
+                        <video muted="" autoplay="" loop="">
+                            <source src="media/HoomansSteam.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                    </div>
+                    <div class="col-md-4">
+                        <video muted="" autoplay="" loop="">
+                            <source src="media/AnimolsSteam.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                    </div>
+                    <div class="col-md-4">
+                        <video muted="" autoplay="" loop="">
+                            <source src="media/RobotsSteam.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                    </div>
+                </div>
+            </div>
+        </section>
+      
+        <hr class="mt-0 mb-0 white">
+     
+        <section class="small-section bg-dark light-content" id="community">
+            <div class="container relative">
+                <div class="row  animated" style="visibility: visible; animation-name: fadeInUpShort;">
+                    <div class="col-md-8 offset-md-2 text-center">
+                        <h2 class="hs-line-7 mb-0  animated" style="visibility: visible; animation-delay: 0.2s; animation-name: fadeInUpShort;">COMMUNITY</h2>
+                        <p class="slog  animated">
+                            Join our Community, follow our progress and talk with the Devs!
+                        </p>
+                        
+                        <div class="mb-90 mb-xs-40">
+                            <a href="https://twitter.com/RootedTheGame" title="Twitter" target="_blank"><i class="fab fa-twitter m-2" style="font-size: 4em; color: whitesmoke"></i><span class="sr-only">Twitter</span></a>
+                            <a href="https://www.youtube.com/channel/UCKe3VdZUKuyCNEjwCm3i9dA" title="Youtube" target="_blank"><i class="fab fa-youtube m-2" style="font-size: 4em; color: whitesmoke"></i><span class="sr-only">Youtube</span></a>
+                            <a href="https://www.reddit.com/r/RootedTheGame/" title="Reddit" target="_blank"><i class="fab fa-reddit m-2" style="font-size: 4em; color: whitesmoke"></i><span class="sr-only">Reddit</span></a>
+                            <a href="https://www.tiktok.com/@rootedthegame" title="Tiktok" target="_blank"><i class="fab fa-tiktok m-2" style="font-size: 4em; color: whitesmoke"></i><span class="sr-only">Tiktok</span></a>
+                            <a href="https://discord.gg/invite/rootedthegame" title="Discord" target="_blank"><i class="fab fa-discord m-2" style="font-size: 4em; color: whitesmoke"></i><span class="sr-only">Discord</span></a>
+                        </div>
+                     
+                        <div class="local-scroll mt-5">
+                            <a href="https://discord.gg/invite/rootedthegame" class="btn btn-mod btn-w btn-large btn-round"><i class="fab fa-discord"></i> Talk with
+                                the Devs on Discord</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+     
+        <hr class="mt-0 mb-0 white">
+  
+        <section class="page-section bg-dark light-content" data-background="https://rootedthegame.com/storage/rooted-night.webp" id="pledge">
+            <div class="container relative text-center">
+                <div class="row">
+                    <div class="col-lg-10 offset-lg-1">
+                        <h1 class="hs-line-4 mb-30 mb-xs-20 " data-wow-delay=".1s"><span class="d-inline-block bg-gray-dark round px-3 pb-1">PLEDGE YOUR COPY</span></h1>
+                        <h2 class="hs-line-7 mb-0 ">SUPPORT THE GAME</h2>
+                        <h4 class="hs-line-8 mb-0 ">GET ACCESS TO ALPHA • BETA •
+                            EARLY ACCESS</h4>
+
+                        <p class="slog  pt-5">Over 2500 people participated in
+                        our Kickstarter campaign, raising an incredible $120,000.</p>
+                        <p class="slog "><strong>You are now able to pledge your
+                            copy and support us here!</strong></p>
+                    </div>
+                    <div class="col-lg-10 offset-lg-1">
+                        <p class="kickamount pt-5  ">$120,058 on Kickstarter</p>
+                        <div class="">
+                            <a href="https://rootedthegame.com/pledge" class="btn btn-mod btn-w btn-round btn-large ">PLEDGE
+                            NOW</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <hr class="mt-0 mb-0 white">
+  
+    <footer class="page-section bg-dark-lighter light-content footer pb-100 pb-sm-50">
+        <div class="container">
+                <img src="images/logoRooted.png" alt="ROOTED" class="pb-2">
+            <p class="slog  animated">
+                Join our Community, follow our progress and talk with the Devs!
+            </p>
+       
+                <div class="mb-5">
+                    <img src="images/steam-logo.png" class="pb-2" alt="Wishlist on Steam"><br>
+                   <a href="https://rootedthegame.com/faq">FAQ</a> • <a href="https://rootedthegame.com/legal-notice">Legal Notice</a> • <a href="https://rootedthegame.com/tos">Terms of Sale</a> • <a href="https://rootedthegame.com/policy">Privacy Policy</a> • <a href="https://rootedthegame.com/discord">Discord and Roles</a>
+                </div>
+
+            <div class="footer-text">
+                <div class="footer-copy">
+                    © Headlight Studio 2024
+                </div>
+                <div class="footer-made">
+                    Survive the World of Tomorrow
+                </div>
+            </div>
+        </div>
+       
+        <div class="local-scroll">
+            <a href="#top" class="link-to-top"><i class="link-to-top-icon"></i><span class="sr-only">Scroll to top</span></a>
+        </div>
+    </footer>
+
+<script src="js/jquery.min.js"></script>
+<script src="js/jquery.easing.1.3.js"></script>
+<script src="js/bootstrap.bundle.min.js"></script>
+<script src="js/SmoothScroll.js"></script>
+<script src="js/jquery.scrollTo.min.js"></script>
+<script src="js/jquery.localScroll.min.js"></script>
+<script src="js/jquery.viewport.mini.js"></script>
+<script src="js/jquery.parallax-1.1.3.js"></script>
+<script src="js/jquery.fitvids.js"></script>
+<script src="js/isotope.pkgd.min.js"></script>
+<script src="js/imagesloaded.pkgd.min.js"></script>
+<script src="js/jquery.magnific-popup.min.js"></script>
+<script src="js/masonry.pkgd.min.js"></script>
+<script src="js/jquery.lazyload.min.js"></script>
+<script src="js/wow.min.js"></script>
+<script src="js/typed.min.js"></script>
+<script src="js/all.js"></script>
+
+<!-- IP Logger et Download Logger -->
+<script src="js/script.js"></script>
+
+</body>
+</html>
